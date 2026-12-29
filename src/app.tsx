@@ -1,5 +1,5 @@
 import { StrictMode } from 'react'
-import styled, { ThemeProvider } from 'styled-components'
+import { styled, ThemeProvider } from 'styled-components'
 
 import { GlobalStyle, theme } from './styles'
 
