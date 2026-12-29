@@ -3,7 +3,6 @@ import { createGlobalStyle, DefaultTheme } from 'styled-components'
 
 // See https://styled-components.com/docs/api#create-a-declarations-file
 declare module 'styled-components' {
-  // eslint-disable-next-line no-shadow
   export interface DefaultTheme {
     bg: string
   }
