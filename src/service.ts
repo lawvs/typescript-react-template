@@ -1,6 +1,9 @@
 /* eslint-disable no-console */
 
-if (import.meta.env.PROD) {
+const printBuildInfo = () => {
+  if (import.meta.env.DEV) {
+    return
+  }
   console.group('Build info')
   console.log('Project:', import.meta.env.VITE_PROJECT_NAME)
   console.log(
@@ -22,3 +25,5 @@ if (import.meta.env.PROD) {
   }
   console.groupEnd()
 }
+
+printBuildInfo()
