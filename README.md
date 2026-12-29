@@ -16,6 +16,7 @@ a boilerplate for Typescript React project
 ## Tests
 
 Run `pnpm test` for watch mode or `pnpm test:ci` for a single run with coverage. Open `coverage/lcov-report/index.html` to inspect the results.
+
 ## Configure
 
 - `process.env.PUBLIC_URL`
