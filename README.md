@@ -11,7 +11,7 @@ a boilerplate for Typescript React project
 - Build with Vite
 - Support SSR
 - Support CI/CD
-- Lint with ESLint, Airbnb's rules, and Prettier
+- Lint with Oxlint and Prettier
 
 ## Configure
 
