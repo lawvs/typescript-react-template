@@ -13,14 +13,10 @@ a boilerplate for Typescript React project
 - Support CI/CD
 - Lint with ESlint and Airbnb's style sheet
 
-## Development and builds
+## Configure
 
-- `pnpm dev` starts Vite on port 3000 with React Fast Refresh.
-- `pnpm build` creates a client-rendered app in `dist/`.
-- `pnpm build:ssr` prerenders the app and its styles, then hydrates it in the browser.
-- `pnpm build:static` prerenders the app without client JavaScript.
-
-Set `PUBLIC_URL` to the deployment URL to serve assets under its path. Assets use relative paths by default. Set `CI=true` to generate source maps and a bundle report at `dist/report.html`.
+- `process.env.PUBLIC_URL`
+- `process.env.CI`
 
 ## License
 
