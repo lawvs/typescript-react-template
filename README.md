@@ -11,7 +11,7 @@ a boilerplate for Typescript React project
 - Build with Vite
 - Support SSR
 - Support CI/CD
-- Lint with Oxlint and Prettier
+- Lint with Oxlint and format with Oxfmt
 
 ## Configure
 
