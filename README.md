@@ -11,7 +11,7 @@ a boilerplate for Typescript React project
 - Build with Vite
 - Support SSR
 - Support CI/CD
-- Lint with ESlint and Airbnb's style sheet
+- Lint with ESLint, Airbnb's rules, and Prettier
 
 ## Development and builds
 
@@ -21,6 +21,10 @@ a boilerplate for Typescript React project
 - `pnpm build:static` prerenders the app without client JavaScript.
 
 Set `PUBLIC_URL` to the deployment URL to serve assets under its path. Assets use relative paths by default. Set `CI=true` to generate source maps and a bundle report at `dist/report.html`.
+
+## Linting
+
+Run `pnpm lint` to check the project or `pnpm lint:fix` to apply automatic fixes. The `typescript` alias provides the TypeScript 6 API required by typescript-eslint. `pnpm typecheck` uses the TypeScript 7 `tsc` binary from `@typescript/native`.
 
 ## License
 
