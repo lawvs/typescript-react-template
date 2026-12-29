@@ -18,7 +18,7 @@ export default defineConfig({
     'no-console': ['warn', { allow: ['warn', 'error'] }],
     'typescript/no-explicit-any': 'error',
     'react/rules-of-hooks': 'error',
-    'react/exhaustive-deps': 'warn',
+    'react/exhaustive-deps': 'error',
     'react/jsx-filename-extension': ['error', { extensions: ['.tsx'] }],
     'react/function-component-definition': [
       'error',
