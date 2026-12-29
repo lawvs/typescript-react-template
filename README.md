@@ -13,10 +13,6 @@ a boilerplate for Typescript React project
 - Support CI/CD
 - Lint with ESlint and Airbnb's style sheet
 
-## Tests
-
-Run `pnpm test` for watch mode or `pnpm test:ci` for a single run with coverage. Open `coverage/lcov-report/index.html` to inspect the results.
-
 ## Development and builds
 
 - `pnpm dev` starts Vite on port 3000 with React Fast Refresh.
