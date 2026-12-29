@@ -18,10 +18,6 @@ a boilerplate for Typescript React project
 - `process.env.PUBLIC_URL`
 - `process.env.CI`
 
-## Linting
-
-Run `pnpm lint` to check the project or `pnpm lint:fix` to apply automatic fixes. The `typescript` alias provides the TypeScript 6 API required by typescript-eslint. `pnpm typecheck` uses the TypeScript 7 `tsc` binary from `@typescript/native`.
-
 ## License
 
 MIT
