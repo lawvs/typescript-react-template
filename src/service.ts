@@ -1,31 +1,27 @@
 /* eslint-disable no-console */
 
 const printBuildInfo = () => {
-  if (process.env.NODE_ENV === 'development') {
+  if (import.meta.env.DEV) {
     return
   }
   console.group('Build info')
-  console.log('Project:', process.env.PROJECT_NAME)
+  console.log('Project:', import.meta.env.VITE_PROJECT_NAME)
   console.log(
     'Build date:',
-    process.env.BUILD_DATE
-      ? new Date(process.env.BUILD_DATE).toLocaleString()
-      : 'Unknown',
+    new Date(import.meta.env.BUILD_DATE).toLocaleString(),
   )
   console.log(
     'Environment:',
-    `${process.env.NODE_ENV}${process.env.CI ? '(ci)' : ''}`,
+    import.meta.env.CI ? 'production(ci)' : 'production',
   )
-  console.log('Version:', process.env.VERSION)
+  console.log('Version:', import.meta.env.VERSION)
 
-  if (process.env.COVERAGE) {
-    console.log('Coverage:', `${document.location.href}${process.env.COVERAGE}`)
-  }
-  if (process.env.REPORT) {
+  if (import.meta.env.CI) {
     console.log(
-      'Bundle report:',
-      `${document.location.href}${process.env.REPORT}`,
+      'Coverage:',
+      new URL('coverage/lcov-report/index.html', document.baseURI).href,
     )
+    console.log('Bundle report:', new URL('report.html', document.baseURI).href)
   }
   console.groupEnd()
 }

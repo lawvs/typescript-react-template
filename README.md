@@ -8,7 +8,7 @@ a boilerplate for Typescript React project
 
 - Equip with Typescript, React, Styled components
 - Test with Vitest and view the [coverage report](https://lawvs.github.io/typescript-react-template/coverage/lcov-report/index.html)
-- Build with Webpack5
+- Build with Vite
 - Support SSR
 - Support CI/CD
 - Lint with ESlint and Airbnb's style sheet
